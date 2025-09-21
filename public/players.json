@@ -1,0 +1,172 @@
+[
+  {
+    "playerId": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "image": "https://i.ibb.co.com/S4qj5jcg/Virat-Kohli-during-the-India-vs-Aus-4th-Test-match-at-Narendra-Modi-Stadium-on-09-March-2023.jpg",
+    "role": "Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm medium",
+    "bidding_price_usd": 2500000
+  },
+  {
+    "playerId": 2,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "image": "https://i.ibb.co.com/WNJvCf63/Babar-Azam.jpg",
+    "role": "Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "N/A",
+    "bidding_price_usd": 1800000
+  },
+  {
+    "playerId": 3,
+    "name": "Pat Cummins",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/FqjrDXzN/pat-sixteen-oct-d.webp",
+    "role": "Bowler",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm fast",
+    "bidding_price_usd": 2200000
+  },
+  {
+    "playerId": 4,
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "image": "https://i.ibb.co.com/f39Ccxp/rashid-Khan-1692858625613-1692858631533.webp",
+    "role": "All-rounder",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm leg break",
+    "bidding_price_usd": 1900000
+  },
+  {
+    "playerId": 5,
+    "name": "Joe Root",
+    "country": "England",
+    "image": "https://i.ibb.co.com/cXMTQ5X2/Joe-Root-HIP1487-cropped.jpg",
+    "role": "Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm off break",
+    "bidding_price_usd": 1700000
+  },
+  {
+    "playerId": 6,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "image": "https://i.ibb.co.com/1Yg1PfMz/kane-williamson.jpg",
+    "role": "Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm off break",
+    "bidding_price_usd": 1600000
+  },
+  {
+    "playerId": 7,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "image": "https://i.ibb.co.com/6jvcksd/gettyimages-1472307522-1-1680093625.jpg",
+    "role": "All-rounder",
+    "batting_type": "Left-hand bat",
+    "bowling_type": "Left-arm orthodox",
+    "bidding_price_usd": 1500000
+  },
+  {
+    "playerId": 8,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "image": "https://i.ibb.co.com/Kpm7tDQ8/jasprit-bumrah-1.webp",
+    "role": "Bowler",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm fast",
+    "bidding_price_usd": 2100000
+  },
+  {
+    "playerId": 9,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/0jGFhMrJ/download.webp",
+    "role": "Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Right-arm leg break",
+    "bidding_price_usd": 1400000
+  },
+  {
+    "playerId": 10,
+    "name": "Ben Stokes",
+    "country": "England",
+    "image": "https://i.ibb.co.com/39WWq004/Getty-Images-2167422293-1140x749.jpg",
+    "role": "All-rounder",
+    "batting_type": "Left-hand bat",
+    "bowling_type": "Right-arm fast-medium",
+    "bidding_price_usd": 2300000
+  },
+  {
+    "playerId": 11,
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "image": "https://i.ibb.co.com/WWtVQFzT/download-1.webp",
+    "role": "Bowler",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "Left-arm fast-medium",
+    "bidding_price_usd": 1300000
+  },
+  {
+    "playerId": 12,
+    "name": "Quinton de Kock",
+    "country": "South Africa",
+    "image": "https://i.ibb.co.com/FLq4JpjM/OIP.webp",
+    "role": "Wicketkeeper-Batsman",
+    "batting_type": "Left-hand bat",
+    "bowling_type": "N/A",
+    "bidding_price_usd": 1200000
+  },
+  {
+    "playerId": 13,
+    "name": "Fakhar Zaman",
+    "country": "Pakistan",
+    "image": "https://i.ibb.co.com/SDnKvdZb/th.webp",
+    "role": "Batsman",
+    "batting_type": "Left-hand bat",
+    "bowling_type": "Left-arm orthodox",
+    "bidding_price_usd": 1100000
+  },
+  {
+    "playerId": 14,
+    "name": "David Warner",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/zVqzkJMm/download-2.webp",
+    "role": "Batsman",
+    "batting_type": "Left-hand bat",
+    "bowling_type": "Right-arm leg break",
+    "bidding_price_usd": 1850000
+  },
+  {
+    "playerId": 15,
+    "name": "Mohammad Rizwan",
+    "country": "Pakistan",
+    "image": "https://i.ibb.co.com/d4sP2Dyc/478c4d6363b5e544e766f7c01059f385.jpg",
+    "role": "Wicketkeeper-Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "N/A",
+    "bidding_price_usd": 1000000
+  },
+  {
+    "playerId": 16,
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "image": "https://i.ibb.co.com/BVz6nP0q/download-3.webp",
+    "role": "Bowler",
+    "batting_type": "Left-hand bat",
+    "bowling_type": "Left-arm fast",
+    "bidding_price_usd": 2400000
+  },
+  {
+    "playerId": 17,
+    "name": "Jos Buttler",
+    "country": "England",
+    "image": "https://i.ibb.co.com/90gJzMg/OIP-1.webp",
+    "role": "Wicketkeeper-Batsman",
+    "batting_type": "Right-hand bat",
+    "bowling_type": "N/A",
+    "bidding_price_usd": 2000000
+  }
+]
