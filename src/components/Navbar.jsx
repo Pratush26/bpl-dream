@@ -7,7 +7,7 @@ export default function Navbar({coin}) {
         <a href="/">
             <img src={logo} className="logo h-12 w-auto" alt="cricket logo" />
         </a>
-        <div className='flex items-center justify-center gap-4'>
+        <div className='hidden sm:flex items-center justify-center gap-4'>
             <a href="/">Home</a>
             <a href="/">Fixtures</a>
             <a href="/">Teams</a>
