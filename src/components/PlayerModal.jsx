@@ -1,10 +1,9 @@
 import flag from '../assets/flag.svg'
 import user from '../assets/user.svg'
 
-export default function PlayerModal({ i, e }) {
-    console.log(e);
+export default function PlayerModal({ e, selectedPlayer, team }) {
     return (
-        <span key={i} className="p-4 rounded-2xl border border-gray-300 space-y-2 text-gray-700">
+        <span className="p-4 rounded-2xl border border-gray-300 space-y-2 text-gray-700">
             <img src={e.image} alt={e.name} className='w-full aspect-square object-cover object-top rounded-2xl' />
             <div className='text-lg font-semibold flex items-center gap-2 ml-1 text-gray-800'>
                 <img src={user} alt="player" className='h-5 w-auto rounded-full' />
@@ -25,33 +24,9 @@ export default function PlayerModal({ i, e }) {
             </div>
             <div className=' flex items-center justify-between gap-2 text-xs font-semibold'>
                 <p>Price: ${e.bidding_price_usd}</p>
-                <button className="bg-gray-100 px-3 py-2 cursor-pointer hover:bg-gray-200 rounded-full transition-colors duration-300 transition-discrete text-xs font-semibold">Choose Player</button>
+                <button disabled={team.includes(e.playerId)} onClick={() => selectedPlayer(e)} 
+                    className="bg-gray-100 disabled:text-gray-400 disabled:bg-gray-200 px-3 py-2 cursor-pointer hover:bg-gray-200 rounded-full transition-colors duration-300 transition-discrete text-xs font-semibold">{team.includes(e.playerId) ? "Selected" : "Choose Player"}</button>
             </div>
         </span>
     )
 }
-
-// batting_type
-// :
-// "Right-hand bat"
-// bidding_price_usd
-// :
-// 2000000
-// bowling_type
-// :
-// "N/A"
-// country
-// :
-// "England"
-// image
-// :
-// "https://i.ibb.co.com/90gJzMg/OIP-1.webp"
-// name
-// :
-// "Jos Buttler"
-// playerId
-// :
-// 17
-// role
-// :
-// "Wicketkeeper-Batsman"

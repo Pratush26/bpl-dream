@@ -9,13 +9,28 @@ const players = async () => {
   const res = await (await fetch('/players.json')).json();
   return res;
 }
-
+let data = players();
 function App() {
+  const [team, setTeam] = useState([])
   const [btn1, setBtn1] = useState(true)
-  let data = players();
+  const [coin, setCoin] = useState(60000000)
+
+  let selectedPlayer = (p) => {
+    if (coin >= p.bidding_price_usd) {
+      setCoin(coin - p.bidding_price_usd);
+      setTeam([...team, p.playerId]);
+      console.log(team)
+    } else alert("You don't have enough coin");
+  }
+
+  let deletePlayer = (pid, pp) => {
+        setTeam(team.filter(id => id !== pid));
+        setCoin(coin + pp);
+    }
+
   return (
     <main>
-      <Navbar />
+      <Navbar coin={coin} />
       <section id='hero' className='w-11/12 rounded-2xl py-10 px-4 my-4 mx-auto flex flex-col items-center justify-center text-center text-white gap-4'>
         <img src={heroImg} alt="cricket image" className='w-1/6 h-auto' />
         <h1 className='text-4xl font-bold'>Assemble Your Ultimate Dream 11 Cricket Team</h1>
@@ -26,15 +41,15 @@ function App() {
         {btn1 ? <h3 className='text-2xl font-bold'>Available Players</h3> : <h3 className='text-2xl font-bold'>Selected Players</h3>}
         <span>
           <button className={`${btn1 ? 'bg-[#88b34a] text-white font-semibold' : 'hover:bg-[#ddebca]'} cursor-pointer py-3 px-6 rounded-tl-2xl rounded-bl-2xl border border-gray-300 transition-colors duration-300 transition-discrete text-sm`} onClick={() => setBtn1(true)}>Available</button>
-          <button className={`${!btn1 ? 'bg-[#88b34a] text-white font-semibold' : 'hover:bg-[#ddebca]'} cursor-pointer py-3 px-6 rounded-tr-2xl rounded-br-2xl border border-gray-300 tansition-colors duration-300 transition-discrete text-sm`} onClick={() => setBtn1(false)}>Selected (0)</button>
+          <button className={`${!btn1 ? 'bg-[#88b34a] text-white font-semibold' : 'hover:bg-[#ddebca]'} cursor-pointer py-3 px-6 rounded-tr-2xl rounded-br-2xl border border-gray-300 tansition-colors duration-300 transition-discrete text-sm`} onClick={() => setBtn1(false)}>Selected ({team.length})</button>
         </span>
       </div>
       {btn1 ?
         <Suspense fallback={"Loading...."}>
-          <AvailableList data={data} />
+          <AvailableList data={data} team={team} selectedPlayer={selectedPlayer} />
         </Suspense>
         :
-        <SelectedList />}
+        <SelectedList team={team} data={data} deletePlayer={deletePlayer}/>}
     </main>
   )
 }

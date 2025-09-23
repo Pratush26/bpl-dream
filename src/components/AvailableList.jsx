@@ -1,12 +1,11 @@
 import { use } from "react";
 import PlayerModal from "./PlayerModal";
 
-export default function AvailableList({data}) {
+export default function AvailableList({data, selectedPlayer, team}) {
     let dataSet = use(data);
-    console.log(dataSet);
     return (
         <section className="w-11/12 mx-auto grid grid-cols-4 gap-4 place-content-center">
-            {dataSet.map((e, i) => <PlayerModal i={i} e={e} /> )}
+            {dataSet.map((e, i) => <PlayerModal key={i} e={e} team={team} selectedPlayer={selectedPlayer} /> )}
         </section>
     )
 }

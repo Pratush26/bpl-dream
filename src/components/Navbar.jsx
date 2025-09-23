@@ -1,7 +1,7 @@
 import logo from '../assets/logo.png'
 import coinImg from '../assets/coin.svg'
 
-export default function Navbar() {
+export default function Navbar({coin}) {
   return (
     <nav className='flex items-center justify-between w-11/12 mx-auto text-sm p-3'>
         <a href="/">
@@ -12,7 +12,7 @@ export default function Navbar() {
             <a href="/">Fixtures</a>
             <a href="/">Teams</a>
             <a href="/">Schedules</a>
-            <span className='flex items-center justify-center gap-1 py-2 px-4 rounded-full border border-gray-300'>0 coin <img src={coinImg} alt="coin" className='h-6 w-6' /></span>
+            <span className='flex items-center justify-center gap-1 py-2 px-4 rounded-full border border-gray-300'><img src={coinImg} alt="coin" className='h-6 w-6' /> {coin}</span>
         </div>
     </nav>
   )
